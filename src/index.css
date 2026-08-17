@@ -1,0 +1,226 @@
+body {
+  margin: 0;
+  background-image:  url('https://abrakadabra.fun/uploads/posts/2022-03/thumbs/1647886104_10-abrakadabra-fun-p-krasivii-temnii-fon-dlya-rabochego-stola-11.jpg');
+  background-repeat: repeat-y;
+  background-size: 100%;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+header{
+  padding-left: 10px;
+}
+a {
+  text-decoration: none;
+}
+
+q{
+   max-width: 100%; 
+  display: inline-block;
+  color: #F5DE62;
+  font-size: 55px;
+  width: 900px;
+  overflow-wrap: break-word;
+  margin-left: 59px;
+ margin-top: -20px;
+}
+
+h1{
+ text-align: center;
+ color:#ECFF77;
+ margin-top: 225px;
+ font-size: 77px;
+}
+h1:hover{
+  transform: scale(1.08);
+}
+
+ol{
+  color: #fff;
+  font-size: 75px;
+}
+
+h2{
+  color:#fff;
+  margin-bottom: 0px;
+}
+
+.telefon{
+  margin-left: 700px;
+  margin-top: -690px;
+  font-size: 45px;
+  text-align: center;
+  width: 45%;
+}
+
+a[href^="tel:"] {
+  color: #4355F6;
+  font-size: 70px;
+}
+a[href^="tel:"]:hover{
+ color: #ECFF77;
+}
+
+.skill{
+  margin-left: 270px;
+  margin-right: 150px;
+}
+
+.skill li::marker{
+   content: "⭐" counter(list-item) ". ";
+}
+
+
+.BSU{
+  text-align: center;
+}
+
+.BSU a{
+  color:#ECFF77;
+  font-size: 35px;
+  height: 40px;
+}
+
+.BSU a:hover{
+  color: rgb(47, 112, 234);
+}
+
+footer h1{
+  margin-top:50px;
+}
+
+.profile{
+  border-radius: 50%;
+ border: 15px solid #ECFF77;
+ width: 520px;
+ height: 555px;
+ margin-left: 50px;
+}
+
+.profile:hover{
+  transform: scale(1.1);
+}
+
+.divprofile{
+   text-align: right;
+   margin: 100px 120px;
+}
+
+
+
+.name{
+  color: #fff;
+  width: 900px;
+  margin-top:-600px;
+  margin-left: 70px;
+  font-size: 100px;
+  overflow-wrap: break-word;
+  text-align: left;
+}
+
+.achiv{
+  margin-left: 50px;
+}
+
+.arrow{
+  rotate: 90deg;
+  margin-bottom: -10px;
+  transition: transform 0.3s ease;
+}
+
+.arrow:hover{
+  transform: scale(1.2);
+}
+
+
+
+.Messangers{
+  font-size: 65px;
+  margin-left: 750px;
+  margin-top: 40px;
+  margin-bottom: 40px ;
+}
+
+.icon{
+  width: 130px;
+  height: 90px;
+  margin-bottom: -15px;
+}
+.Messangers a{
+  color: #fff;
+}
+
+.Messangers a:hover{
+ color: rgb(47, 112, 234);
+}
+
+.viberic{
+  width: 150px;
+  height: 110px;
+  margin-left: -10px;
+  margin-right: 60px;
+  margin-bottom: -25px;
+}
+
+.tgic{
+  margin-right: 110px;
+  margin-bottom: -20px;
+}
+
+.VKic{
+  margin-right: 5px;
+  width: 120px;
+  height: 80px;
+}
+.instagramic{
+  margin-right: 25px;
+  width: 120px;
+  height: 80px;
+}
+
+.section2{
+  margin-top: -100px;
+}
+
+.vertical{
+  width: 25%;
+  height: auto;
+  margin: 50px;
+ border: 5px solid #F5DE62;
+}
+
+
+.horizontal{
+  width:80%;
+  height: auto;
+  margin-bottom: 25px;
+  border: 5px solid #F5DE62;
+}
+
+.vertical:hover{
+  border: 5px solid #00FFFF;
+  
+}
+.horizontal:hover{
+  border: 5px solid #00FFFF;
+}
+
+.Olympiads{
+  text-align: center;
+}
+
+.Attestat{
+  text-align: center;
+  margin-top: 25px;
+}
+.section2 a{
+  color: #ECFF77;
+}
+.section2 a:hover{
+  color: #4355F6;
+}
+.arrow.rotated{
+  transform: rotate(180deg);
+}
